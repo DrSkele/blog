@@ -1,6 +1,9 @@
 ---
 url: https://www.youtube.com/watch?v=M2LMd_ZGzDU
 publish: true
+created: 2026-03-10
+published: 2026-03-10
+modified: 2026-03-10
 tags:
   - android
   - compose

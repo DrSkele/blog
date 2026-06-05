@@ -4,6 +4,9 @@ tags:
   - compose
   - ui
 publish: true
+created: 2026-03-25
+published: 2026-03-25
+modified: 2026-03-25
 ---
 # [Docs : UI Events](https://developer.android.com/topic/architecture/ui-layer/events?_gl=1*19ya8mt*_up*MQ..*_ga*MTM4MzQ3NzUxMy4xNzc0MjQ3NDgx*_ga_6HH9YJMN9M*czE3NzQyNDc0ODEkbzEkZzAkdDE3NzQyNDc0ODEkajYwJGwwJGgxOTE3NjI5NTQ3)
 

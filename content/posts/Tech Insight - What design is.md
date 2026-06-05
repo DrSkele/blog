@@ -4,6 +4,9 @@ tags:
   - backend
   - article
 publish: true
+created: 2026-03-16
+published: 2026-03-16
+modified: 2026-03-16
 ---
 # [Article : I Thought I Knew System Design Until I Met a Google L7 Interviewer](https://medium.com/beyond-localhost/i-thought-i-knew-system-design-until-i-met-a-google-l7-interviewer-239385b24881)
 

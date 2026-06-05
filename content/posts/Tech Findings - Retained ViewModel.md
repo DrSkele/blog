@@ -5,6 +5,9 @@ tags:
   - article
 url: https://medium.com/proandroiddev/viewmodel-is-deprecated-77a4caa9b359
 publish: true
+created: 2026-03-15
+published: 2026-03-15
+modified: 2026-03-15
 ---
 # [Article : ViewModel is deprecated - *not really](https://medium.com/proandroiddev/viewmodel-is-deprecated-77a4caa9b359)
 
